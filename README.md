@@ -1,48 +1,69 @@
-# Hi there 👋
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Hi there, I'm Julius Sinaga. Become a Star." />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Become+to+Star)](https://git.io/typing-svg)
+## 👋 About Me
 
-[![An image of @juliussinaga's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/juliussinaga)](https://holopin.io/@juliussinaga)
+I study **Information Systems** at [Institut Teknologi Del](https://www.del.ac.id/) and build web and mobile apps with Laravel, React, and Flutter.
 
-<img src="https://www.codewars.com/users/Ulkaboos/badges/small">
+For my thesis, my team and I are testing how well language models can match everyday descriptions of small businesses to Indonesia’s **KBLI 2025** industry codes.
 
-## About Me:
+I also enjoy helping other students find and fix bugs in their code.
 
-- 👋 Hi, I’m @JuliusSinaga
-- 👀 I’m interested in Programming
-- 🌱 I’m currently learning [Institute Technology of DEL](https://www.del.ac.id/) 
-- 📫 How to reach me : juliussinaga712@gmail.com
+## 🔗 Connect With Me
 
-## Education:
+<a href="mailto:juliussinaga712@gmail.com"><strong>Email</strong></a> · <a href="https://www.linkedin.com/in/julius-sinaga"><strong>LinkedIn</strong></a> · <a href="https://www.instagram.com/julius.kaisar30/"><strong>Instagram</strong></a> · <a href="https://discord.com/users/716192652508397579"><strong>Discord</strong></a>
 
-#### 1. [Institut Tekonologi Del](https://www.del.ac.id/) | [Information System](https://www.del.ac.id/?page_id=3534) | Laguboti `2023`
-#### 2. [SMAN 1 Pangururan](https://infosekolah.net/cari/sekolah/SMAN-1-PANGURURAN-Kec.-Pangururan-Prov.-Sumatera-Utara/f6283652e7cff259426ada551fb85899ea32906e/) | MIPA | Pangururan '2020-2023'
+## 💻 Tech Stack
 
-## 🌐 Socials:
-[![E-mail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:juliussinaga712@gmail.com) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ulkaboos_) 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/716192652508397579) 
-[![Linkedn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julius-sinaga)
+<p align="center">
+  <img width="366" src="./assets/languages.svg" alt="Languages — C, C++, Java, Python, TypeScript" />
+  <img width="366" src="./assets/apps.svg" alt="Web and mobile — Laravel, React, Next.js, Node.js, Flutter" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=JuliusSinaga&theme=merko&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=JuliusSinaga&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=JuliusSinaga&theme=merko&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img width="366" src="./assets/databases.svg" alt="Databases — PostgreSQL, MySQL, MariaDB" />
+  <img width="366" src="./assets/tools.svg" alt="Tools — Git, Docker, Debian, Apache Maven, Figma" />
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=JuliusSinaga&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 📊 GitHub Stats
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=light)
+<p align="center">
+  <a href="https://github.com/JuliusSinaga"><img width="366" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JuliusSinaga&amp;theme=tokyonight" alt="JuliusSinaga's stars, commits, pull requests, issues and repositories contributed to" /></a>
+  <a href="https://github.com/JuliusSinaga?tab=repositories"><img width="366" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JuliusSinaga&amp;theme=tokyonight" alt="Top languages by repository" /></a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=JuliusSinaga&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://github.com/JuliusSinaga#js-contribution-activity"><img width="540" src="https://streak-stats.demolab.com/?user=JuliusSinaga&amp;theme=tokyonight&amp;hide_border=true" alt="Total contributions, current streak and longest streak for JuliusSinaga" /></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=JuliusSinaga&icon=6&color=12)](https://visitcount.itsvg.in)
+## 💼 Experience
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Teaching Assistant** · Guided students through C and Java exercises in procedural and visual programming labs.
+- **Chair, Del Programming Club** · Coordinated club activities for student programmers at IT Del.
+- **Vice Chair, Majelis Permusyawaratan Mahasiswa (MPM)** · Helped present student concerns to campus leaders.
 
+<details>
+<summary><strong>Education</strong></summary>
 
+- **Institut Teknologi Del** · Information Systems (2023–present)
+- **SMAN 1 Pangururan** · Mathematics and Natural Sciences (2020–2023)
+
+</details>
+
+## 🏅 Achievements
+
+**GitHub** · [Pull Shark ×2](https://github.com/JuliusSinaga?achievement=pull-shark&tab=achievements) &nbsp; · &nbsp; **Holopin** · [Early Bird Pegasaurus](https://www.holopin.io/userbadge/clxg5l3hc25490cmg1ztrcjwm)
+
+<details>
+<summary><strong>Codewars rank &amp; Holopin badges</strong></summary>
+
+[![Codewars rank for Ulkaboos](https://www.codewars.com/users/Ulkaboos/badges/small)](https://www.codewars.com/users/Ulkaboos)
+
+[![Julius Sinaga’s Holopin badges](https://holopin.me/juliussinaga)](https://holopin.io/@juliussinaga)
+
+</details>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by!" />
+</p>
