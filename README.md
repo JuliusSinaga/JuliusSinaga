@@ -6,8 +6,6 @@
 
 I study **Information Systems** at [Institut Teknologi Del](https://www.del.ac.id/) and build web and mobile apps with Laravel, React, and Flutter.
 
-For my thesis, my team and I are testing how well language models can match everyday descriptions of small businesses to Indonesia’s **KBLI 2025** industry codes.
-
 I also enjoy helping other students find and fix bugs in their code.
 
 ## 🔗 Connect With Me
